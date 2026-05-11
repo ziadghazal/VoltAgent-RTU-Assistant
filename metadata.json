@@ -1,0 +1,6 @@
+{
+  "name": "VoltAgent RTU Assistant",
+  "description": "Industrial SCADA and RTU commissioning expert platform for troubleshooting, diagnostics, and signal analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-powered diagnostics", "Industrial signal analysis", "SCADA log parsing"]
+}
